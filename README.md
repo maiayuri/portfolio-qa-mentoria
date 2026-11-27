@@ -33,3 +33,19 @@ Abra `portfolio.html` para conhecer o portfólio e `index.html` para utilizar a 
 Portfólio pessoal de Yuri Raphael Maia. A atividade acadêmica de QA contou com Yuri Raphael Maia, Lays Charelli Domingos, Giovana De Araujo Machado, Samara Hevila Araújo Pereira e Viviane De Oliveira. Os artefatos coletivos são preservados como evidência dessa colaboração.
 
 [Perfil GitHub](https://github.com/maiayuri)
+
+## Estrutura do repositório
+
+```text
+portfolio-qa-mentoria/
+├── README.md          # Apresentação e resultados
+├── portfolio.html     # Portfólio profissional
+├── index.html         # Aplicação QAnexa
+├── docs/
+│   └── estrategia-de-testes.md
+└── entrega/
+    ├── QAnexa_Relatorio_Final.pdf
+    └── evidencias/    # Capturas e índice
+```
+
+[Leia a estratégia de QA e o plano de evolução](docs/estrategia-de-testes.md). As melhorias propostas não são apresentadas como testes já executados.
